@@ -32,7 +32,7 @@ jobs:
           - { name: linux-x86_64, target: x86_64-unknown-linux-musl, runner: ubuntu-latest }
           - { name: linux-aarch64, target: aarch64-unknown-linux-musl, runner: ubuntu-22.04-arm }
           # teranos: macos-15 arm64 runners were not acquired six times (2026-12-17).
-          - { name: macos-aarch64, target: aarch64-apple-darwin, runner: "${{ github.repository == 'teranos/herdr-core' && 'macos-14' || 'macos-15' }}" }
+          - { name: macos-aarch64, target: aarch64-apple-darwin, runner: "${{ github.repository == 'teranos/herdr-core' && 'macos-26' || 'macos-15' }}" }
           # Cross-build on Apple Silicon; verify the Intel binary under Rosetta.
           - { name: macos-x86_64, target: x86_64-apple-darwin, runner: macos-15 }
           - { name: windows-x86_64, target: x86_64-pc-windows-msvc, runner: windows-2022 }
