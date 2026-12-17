@@ -562,6 +562,11 @@ impl Terminal {
         self.hooks.xtversion = version.to_string();
     }
 
+    /// The cell size in pixels this terminal reports to its program.
+    pub fn cell_size(&self) -> (u32, u32) {
+        self.hooks.cell
+    }
+
     /// Display facts from a viewer: default colors and cell size in pixels.
     /// `None` keeps what was known before. Changed colors queue a mode 2031 report
     /// for subscribers, even within the same light/dark scheme (they may re-query).
